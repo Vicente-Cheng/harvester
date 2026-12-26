@@ -1,4 +1,7 @@
-#!/bin/bash -e
+#!/bin/bash
+# The Dockerfile runs this script as `bash <script>`, which ignores shebang options.
+set -e
+
 # This script collects the chart and app versions of the Rancher dependencies
 # that Harvester bundles (fleet, fleet-crd, rancher-webhook).
 #
